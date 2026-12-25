@@ -1,7 +1,8 @@
 ---
 id: copy-for-ai
 name: Copy for AI
-version: 0.1.0
+version: 0.1.1
+market: true
 api: 0
 kind: [extension]
 description: Copy a Markdown or CSV file from Files without sending it.

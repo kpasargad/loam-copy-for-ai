@@ -1,8 +1,9 @@
 ---
 id: copy-for-ai
 name: Copy for AI
-version: 0.1.1
+version: 0.1.2
 market: true
+author: Loam community
 api: 0
 kind: [extension]
 description: Copy a Markdown or CSV file from Files without sending it.
